@@ -1,0 +1,29 @@
+# Canonical host: www (matches the URLs Google already indexes)
+https://winnipegtopmedia.ca/*  https://www.winnipegtopmedia.ca/:splat  301!
+http://winnipegtopmedia.ca/*   https://www.winnipegtopmedia.ca/:splat  301!
+
+# Legacy Squarespace URLs → new structure (preserves indexed links)
+/home               /            301
+/home/              /            301
+/services-content   /services/   301
+/new-page           /work/       301
+/appointments       /contact/    301
+/cart               /            301
+/blog               /            301
+/blog/*             /            301
+
+# Renamed service page
+/services/matterport-3d-scanning/   /services/3d-scanning-virtual-tours/   301
+/services/corporate-film/            /services/cinematography/              301
+
+# Industry and category pages renamed (December 2026)
+/industries/construction/              /industries/construction-contracting/         301
+/industries/construction-infrastructure/ /industries/construction-contracting/       301
+/industries/finance-banking-insurance/ /industries/banking-finance-investment/       301
+/industries/healthcare-pharmaceuticals/ /industries/healthcare-medical/              301
+/industries/sports-entertainment/      /industries/professional-sports/              301
+/industries/real-estate-development/   /industries/commercial-real-estate/           301
+/industries/public-sector-education/   /industries/government-public-institutions/   301
+/industries/utilities-infrastructure/  /industries/energy-utilities/                 301
+/services/reality-capture/             /services/3d-scanning-virtual-tours/          301
+/services/3d-and-reality-capture/      /services/3d-scanning-virtual-tours/          301
