@@ -1,6 +1,6 @@
-# Canonical host: www (matches the URLs Google already indexes)
-https://winnipegtopmedia.ca/*  https://www.winnipegtopmedia.ca/:splat  301!
-http://winnipegtopmedia.ca/*   https://www.winnipegtopmedia.ca/:splat  301!
+# Canonical host: winnipegtopmedia.ca, without www
+https://www.winnipegtopmedia.ca/*  https://winnipegtopmedia.ca/:splat  301!
+http://www.winnipegtopmedia.ca/*   https://winnipegtopmedia.ca/:splat  301!
 
 # Legacy Squarespace URLs → new structure (preserves indexed links)
 /home               /            301
