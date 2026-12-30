@@ -6,6 +6,18 @@ French version of every page (version française): https://winnipegtopmedia.ca/f
 Contact: sales@winnipegtopmedia.ca
 Location: Winnipeg, Manitoba, Canada. Service area: Winnipeg, the Capital Region, Southern Manitoba, Westman, Parkland, the Interlake and Northern Manitoba.
 
+## Core services
+
+- [Video production](https://winnipegtopmedia.ca/services/video-production/): Full-service video production in Winnipeg: brand films, commercials, corporate, training, safety and recruitment videos, drone and timelapse, from script to final cut.
+- [Web development](https://winnipegtopmedia.ca/services/web-development/): Bilingual websites, campaign pages and launch pages for companies in Winnipeg and Manitoba, planned with the film that sends people there and checked for speed, accessibility and search before launch.
+- [Full-stack development](https://winnipegtopmedia.ca/services/full-stack-development/): Client portals, review rooms, booking, quoting tools and dashboards for companies in Winnipeg and Manitoba, with user roles, data rules and handoff explained in plain language before any code is written.
+- [Photography](https://winnipegtopmedia.ca/services/photography/): Architectural, corporate and real estate photography, 3D virtual tours, and construction progress and closeout documentation in Winnipeg and Manitoba.
+- [Printing services](https://winnipegtopmedia.ca/services/printing/): Brochures, catalogues, capability sheets, signage, direct mail and trade-show displays for companies in Winnipeg and Manitoba, with files, proofs, finishing and delivery planned back from the day you need them.
+
+## Production brief
+
+- [Open the crate](https://winnipegtopmedia.ca/production-brief/): A production brief you can take to a meeting: the idea, five shots, access and schedule, deliverables, languages and next step for a 60-second sales film about a custom order moving through a Winnipeg plant.
+
 ## Film and video
 
 - [Cinematography](https://winnipegtopmedia.ca/services/cinematography/): Cinematic brand films, commercials and project films for construction, industrial and commercial clients in Winnipeg and across Manitoba.
